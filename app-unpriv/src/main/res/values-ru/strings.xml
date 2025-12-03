@@ -1,0 +1,21 @@
+<resources>
+    <string name="compatibility_check">Проверка совместимости</string>
+    <string name="open_sim_toolkit">Открыть SIM Toolkit</string>
+
+    <!-- Toast -->
+    <string name="toast_ara_m_copied">ARA-M SHA-1 скопирован в буфер обмена</string>
+    <string name="toast_prompt_to_enable_sim_toolkit">Пожалуйста, ВКЛЮЧИТЕ приложение "%s"</string>
+
+    <!-- Quick Compatibility -->
+    <string name="quick_compatibility">Быстрая проверка совместимости</string>
+    <string name="quick_compatibility_compatible">Ваш смартфон может управлять картами, совместимыми с %s</string>
+    <string name="quick_compatibility_not_compatible">Ваш смартфон несовместим с %s</string>
+    <string name="quick_compatibility_not_compatible_but_usb">Ваш смартфон не полностью совместим с %s. Однако вы все равно можете использовать USB-ридер смарт-карт для почти полной функциональности.</string>
+    <string name="quick_compatibility_result_slots">Доступные слоты: %s</string>
+    <string name="quick_compatibility_result_slots_isdr">Доступ к ISD-R: %s</string>
+    <string name="quick_compatibility_result_notes">Примечание: эти результаты приведены только для справки. Даже если SIM-слот не указан выше, он <i>может</i> быть совместим после установки SIM-карты.</string>
+    <string name="quick_compatibility_result_notes_incompatible">Примечание: если у вас в данный момент не вставлена ни одна SIM-карта, попробуйте выполнить проверку совместимости еще раз после ее установки. Подойдет любая SIM-карта.</string>
+    <string name="quick_compatibility_button_continue">Продолжить</string>
+    <string name="quick_compatibility_skip">Больше не показывать это сообщение</string>
+    <string name="quick_compatibility_unknown">Неизвестно</string>
+</resources>

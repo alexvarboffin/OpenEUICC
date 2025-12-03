@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="no_euicc">На этом устройстве не обнаружена съемная карта eUICC, доступная этому приложению. Вставьте совместимую карту или USB-ридер.</string>
+    <string name="no_profile">На этой eSIM (пока) нет профилей.</string>
+
+    <string name="notification_help">Помощь</string>
+
+    <string name="profile_reload_slots">Перезагрузить слоты</string>
+    <string name="profile_no_enabled_profile">Неизвестно</string>
+
+    <string name="channel_name_format">Логический слот %d</string>
+
+    <!-- Profile -->
+    <string name="profile_state_enabled">Включен</string>
+    <string name="profile_state_disabled">Отключен</string>
+    <string name="profile_provider">Поставщик:</string>
+    <string name="profile_class">Класс:</string>
+    <string name="profile_class_testing">Тестирование</string>
+    <string name="profile_class_provisioning">Подготовка</string>
+    <string name="profile_class_operational">Рабочий</string>
+
+    <string name="profile_enable">Включить</string>
+    <string name="profile_disable">Отключить</string>
+    <string name="profile_delete">Удалить</string>
+    <string name="profile_rename">Переименовать</string>
+
+    <string name="profile_switch_timeout">Тайм-аут ожидания переключения профилей eSIM. Возможно, это ошибка в прошивке модема вашего телефона. Попробуйте включить/выключить режим полета, перезапустить приложение или перезагрузить телефон.</string>
+    <string name="profile_switch_did_not_refresh">Операция прошла успешно, но модем вашего телефона отказался обновляться. Возможно, вам потребуется включить/выключить режим полета или перезагрузиться, чтобы использовать новый профиль.</string>
+
+    <string name="toast_profile_enable_failed">Не удалось переключиться на новый профиль eSIM.</string>
+    <string name="toast_profile_delete_confirm_text_mismatched">Несоответствие строки подтверждения</string>
+    <string name="toast_euicc_memory_reset_confirm_text_mismatched">Несоответствие строки подтверждения</string>
+    <string name="toast_euicc_memory_reset_finitshed">Этот чип был стерт</string>
+    <string name="toast_iccid_copied">ICCID скопирован в буфер обмена</string>
+    <string name="toast_sn_copied">Серийный номер скопирован в буфер обмена</string>
+    <string name="toast_eid_copied">EID скопирован в буфер обмена</string>
+    <string name="toast_atr_copied">ATR скопирован в буфер обмена</string>
+
+    <string name="usb_permission">Предоставить разрешение на использование USB</string>
+    <string name="usb_permission_needed">Требуется разрешение для доступа к USB-ридеру смарт-карт.</string>
+    <string name="usb_failed">Не удалось подключиться к eSIM через USB-ридер смарт-карт.</string>
+
+    <string name="task_notification">Длительные задачи</string>
+    <string name="task_profile_download">Загрузка профиля eSIM</string>
+    <string name="task_profile_download_failure">Не удалось загрузить профиль eSIM</string>
+    <string name="task_profile_rename">Переименование профиля eSIM</string>
+    <string name="task_profile_rename_failure">Не удалось переименовать профиль eSIM</string>
+    <string name="task_profile_delete">Удаление профиля eSIM</string>
+    <string name="task_profile_delete_failure">Не удалось удалить профиль eSIM</string>
+    <string name="task_profile_switch">Переключение профиля eSIM</string>
+    <string name="task_profile_switch_failure">Не удалось переключить профиль eSIM</string>
+    <string name="task_euicc_memory_reset">Стирание чипа eSIM</string>
+    <string name="task_euicc_memory_reset_failure">Не удалось стереть чип eSIM</string>
+
+    <string name="profile_download">Новая eSIM</string>
+    <string name="profile_download_server">Сервер (RSP / SM-DP+)</string>
+    <string name="profile_download_code">Код активации</string>
+    <string name="profile_download_confirmation_code">Код подтверждения (необязательно)</string>
+    <string name="profile_download_confirmation_code_required">Код подтверждения (обязательно)</string>
+    <string name="profile_download_imei">IMEI (необязательно)</string>
+
+    <string name="profile_download_low_nvram_title">Низкая оставшаяся емкость</string>
+    <string name="profile_download_low_nvram_message">Этот профиль может не загрузиться из-за низкой оставшейся емкости.</string>
+    <string name="profile_download_no_lpa_string">Код LPA не найден в буфере обмена</string>
+    <string name="profile_download_incorrect_lpa_string">Не удалось разобрать</string>
+    <string name="profile_download_incorrect_lpa_string_message">Не удалось разобрать QR-код или содержимое буфера обмена как код LPA.</string>
+
+    <string name="download_wizard">Мастер загрузки</string>
+    <string name="download_wizard_back">Назад</string>
+    <string name="download_wizard_next">Далее</string>
+    <string name="download_wizard_slot_removed">Выбранная SIM-карта была удалена</string>
+    <string name="download_wizard_slot_select">Выберите или подтвердите eSIM, на которую вы хотите загрузить:</string>
+    <string name="download_wizard_slot_type">Тип:</string>
+    <string name="download_wizard_slot_type_removable">Съемная</string>
+    <string name="download_wizard_slot_type_internal">Внутренняя</string>
+    <string name="download_wizard_slot_type_internal_port">Внутренняя, порт %d</string>
+    <string name="download_wizard_slot_active_profile">Активный профиль:</string>
+    <string name="download_wizard_slot_free_space">Свободное место:</string>
+    <string name="download_wizard_method_select">Как вы хотите загрузить профиль eSIM?</string>
+    <string name="download_wizard_method_qr_code">Сканировать QR-код с помощью камеры</string>
+    <string name="download_wizard_method_gallery">Загрузить QR-код из галереи</string>
+    <string name="download_wizard_method_clipboard">Загрузить из буфера обмена</string>
+    <string name="download_wizard_method_manual">Ввести вручную</string>
+    <string name="download_wizard_details">Введите или подтвердите данные для загрузки вашей eSIM:</string>
+    <string name="download_wizard_progress">Загрузка вашей eSIM…</string>
+    <string name="download_wizard_progress_step_preparing">Подготовка</string>
+    <string name="download_wizard_progress_step_connecting">Установка соединения с сервером</string>
+    <string name="download_wizard_progress_step_authenticating">Аутентификация вашего устройства на сервере</string>
+    <string name="download_wizard_progress_step_downloading">Загрузка профиля eSIM</string>
+    <string name="download_wizard_progress_step_finalizing">Загрузка профиля eSIM в хранилище</string>
+    <string name="download_wizard_diagnostics">Диагностика ошибок</string>
+    <string name="download_wizard_diagnostics_error_code">Код ошибки: %s</string>
+    <string name="download_wizard_diagnostics_last_http_status">Последний статус HTTP (от сервера): %d</string>
+    <string name="download_wizard_diagnostics_last_http_response">Последний ответ HTTP (от сервера):</string>
+    <string name="download_wizard_diagnostics_last_http_exception">Последнее исключение HTTP:</string>
+    <string name="download_wizard_diagnostics_last_apdu_response">Последний ответ APDU (от SIM): %s</string>
+    <string name="download_wizard_diagnostics_last_apdu_response_success">Последний ответ APDU (от SIM) успешен</string>
+    <string name="download_wizard_diagnostics_last_apdu_response_fail">Последний ответ APDU (от SIM) является сбоем</string>
+    <string name="download_wizard_diagnostics_last_apdu_exception">Последнее исключение APDU:</string>
+    <string name="download_wizard_diagnostics_save">Сохранить</string>
+    <string name="download_wizard_diagnostics_file_template">Диагностика в %s</string>
+    <string name="download_wizard_error_iccid_already">Этот профиль eSIM уже присутствует на вашем чипе eSIM.</string>
+    <string name="download_wizard_error_insufficient_memory">На вашем чипе eSIM недостаточно памяти для загрузки профиля.</string>
+    <string name="download_wizard_error_unsupported_profile">Этот профиль eSIM не поддерживается вашим чипом eSIM.</string>
+    <string name="download_wizard_error_card_internal_error">В вашем чипе eSIM произошла ошибка.</string>
+    <string name="download_wizard_error_eid_not_supported">EID вашего устройства или чипа eSIM не поддерживается вашим оператором.</string>
+    <string name="download_wizard_error_eid_mismatch">Этот профиль eSIM был загружен на другое устройство.</string>
+    <string name="download_wizard_error_profile_unreleased">Этот профиль eSIM был отозван.</string>
+    <string name="download_wizard_error_matching_id_refused">Код активации недействителен.</string>
+    <string name="download_wizard_error_profile_retries_exceeded">Превышено максимальное количество попыток загрузки профиля eSIM.</string>
+    <string name="download_wizard_error_confirmation_code_missing">Для загрузки этого профиля требуется код подтверждения.</string>
+    <string name="download_wizard_error_confirmation_code_refused">Введенный вами код подтверждения недействителен.</string>
+    <string name="download_wizard_error_profile_expired">Срок действия этого профиля eSIM истек.</string>
+    <string name="download_wizard_error_confirmation_code_retries_exceeded">Превышено максимальное количество попыток загрузки кода подтверждения.</string>
+    <string name="download_wizard_error_unknown_hostname">Неизвестный адрес SM-DP+</string>
+    <string name="download_wizard_error_network_unreachable">Сеть недоступна</string>
+    <string name="download_wizard_error_tls_certificate">Ошибка сертификата TLS, этот профиль eSIM не поддерживается</string>
+    <string name="download_wizard_error_suggest_profile_installed">Вы пытаетесь переустановить уже загруженный профиль eSIM</string>
+    <string name="download_wizard_error_suggest_insufficient_memory">Удалите некоторые неиспользуемые профили eSIM и повторите попытку</string>
+    <string name="download_wizard_error_suggest_contact_carrier">Пожалуйста, свяжитесь с вашим оператором для получения помощи.</string>
+    <string name="download_wizard_error_suggest_contact_reissue">Пожалуйста, свяжитесь с вашим оператором для перевыпуска этого профиля eSIM.</string>
+    <string name="download_wizard_error_suggest_network_unreachable">Попробуйте еще раз после подключения к другой сети (например, переключения между Wi-Fi и мобильными данными).</string>
+
+    <string name="logs_saved_message">Журналы были сохранены по выбранному пути. Хотите поделиться журналом через другое приложение?</string>
+
+    <string name="profile_rename_new_name">Новый псевдоним</string>
+    <string name="profile_rename_encoding_error">Не удалось закодировать псевдоним в UTF-8</string>
+    <string name="profile_rename_too_long">Псевдоним длиннее 64 символов</string>
+    <string name="profile_rename_failure">Неизвестная ошибка при переименовании профиля</string>
+
+    <string name="profile_delete_confirm">Вы уверены, что хотите удалить профиль %s? Эта операция необратима.</string>
+    <string name="profile_delete_confirm_input">Введите '%s' здесь, чтобы подтвердить удаление</string>
+
+    <string name="profile_notifications">Уведомления</string>
+    <string name="profile_notifications_detailed_format">Уведомления (%s)</string>
+    <string name="profile_notifications_show">Управление уведомлениями</string>
+    <string name="profile_notifications_help">Профили eSIM могут отправлять уведомления оператору при их загрузке, удалении, включении или отключении. Здесь перечислен список этих уведомлений для отправки.\n\nВ настройках вы можете указать, следует ли отправлять каждый тип уведомлений автоматически. Обратите внимание, что даже если уведомление было отправлено, оно не будет автоматически удалено из записи, если только в очереди не закончится место.\n\nЗдесь вы можете вручную отправить или удалить каждое ожидающее уведомление.</string>
+    <string name="profile_notification_operation_download">Загружено</string>
+    <string name="profile_notification_operation_delete">Удалено</string>
+    <string name="profile_notification_operation_enable">Включено</string>
+    <string name="profile_notification_operation_disable">Отключено</string>
+
+    <string name="profile_notification_process">Обработать</string>
+    <string name="profile_notification_delete">Удалить</string>
+
+    <string name="euicc_info">Информация о eUICC</string>
+    <string name="euicc_info_activity_title">Информация о eUICC (%s)</string>
+    <string name="euicc_info_access_mode">Режим доступа</string>
+    <string name="euicc_info_removable">Съемная</string>
+    <string name="euicc_info_sku">Название продукта</string>
+    <string name="euicc_info_sn">Серийный номер продукта</string>
+    <string name="euicc_info_bl_ver">Версия загрузчика продукта</string>
+    <string name="euicc_info_fw_ver">Версия прошивки продукта</string>
+    <string name="euicc_info_sgp22_version">Версия SGP.22</string>
+    <string name="euicc_info_firmware_version">Версия ОС eUICC</string>
+    <string name="euicc_info_gp_version">Версия GlobalPlatform</string>
+    <string name="euicc_info_sas_accreditation_number">Номер аккредитации SAS</string>
+    <string name="euicc_info_pp_version">Версия защищенного профиля</string>
+    <string name="euicc_info_free_nvram">Свободная NVRAM (хранилище профилей eSIM)</string>
+    <string name="euicc_info_free_nvram_hint">(только для справки)</string>
+    <string name="euicc_info_ci_type">Эмитент сертификата (CI)</string>
+    <string name="euicc_info_ci_gsma_live">Рабочий CI GSMA</string>
+    <string name="euicc_info_ci_gsma_test">Тестовый CI GSMA</string>
+    <string name="euicc_info_ci_unknown">Неизвестный CI eSIM</string>
+
+    <string name="euicc_memory_reset">Стереть eUICC</string>
+    <string name="euicc_memory_reset_title">Стереть eUICC</string>
+    <string name="euicc_memory_reset_message">Пожалуйста, подтвердите удаление всех профилей на этом чипе и поймите, что эта операция необратима.\n\nEID: %1$s\n\n%2$s</string>
+    <string name="euicc_memory_reset_hint_text">Введите '%s' здесь, чтобы подтвердить</string>
+    <string name="euicc_memory_reset_confirm_text">Я ПОДТВЕРЖДАЮ, ЧТО СТИРАЮ ЧИП, EID КОТОРОГО ЗАКАНЧИВАЕТСЯ НА %s, И ПОНИМАЮ, ЧТО ЭТО НЕОБРАТИМО</string>
+    <string name="euicc_memory_reset_invoke_button">Стереть</string>
+
+    <!-- eUICC Info -->
+    <string name="euicc_info_yes">Да</string>
+    <string name="euicc_info_no">Нет</string>
+    <string name="euicc_info_unknown">Неизвестно</string>
+    <string name="euicc_info_unavailable">Информация недоступна</string>
+
+    <string name="logs_save">Сохранить</string>
+    <string name="logs_filename_template">Журналы в %s</string>
+
+    <string name="developer_options_steps">Вы в %d шагах от того, чтобы стать разработчиком.</string>
+    <string name="developer_options_enabled">Теперь вы разработчик!</string>
+
+    <string name="isdr_aid_list">Список ISD-R AID</string>
+    <string name="isdr_aid_list_saved">Сохранен пользовательский список ISD-R AID.</string>
+    <string name="isdr_aid_list_restore_defaults">Сброс</string>
+
+    <string name="pref_settings">Настройки</string>
+    <string name="pref_notifications">Уведомления</string>
+    <string name="pref_notifications_desc">Операции с профилями eSIM отправляют уведомления оператору. При необходимости настройте это поведение здесь.</string>
+    <string name="pref_notifications_download">Загрузки</string>
+    <string name="pref_notifications_download_desc">Отправлять уведомления о <i>загрузке</i> профилей</string>
+    <string name="pref_notifications_delete">Удаление</string>
+    <string name="pref_notifications_delete_desc">Отправлять уведомления об <i>удалении</i> профилей</string>
+    <string name="pref_notifications_switch">Переключение</string>
+    <string name="pref_notifications_switch_desc">Отправлять уведомления о <i>переключении</i> профилей\nОбратите внимание, что этот тип уведомлений ненадежен.</string>
+    <string name="pref_advanced">Расширенные</string>
+    <string name="pref_advanced_disable_safeguard_removable_esim">Разрешить отключение/удаление активного профиля</string>
+    <string name="pref_advanced_disable_safeguard_removable_esim_desc">По умолчанию это приложение запрещает отключать активный профиль на съемной eSIM, вставленной в устройство, поскольку это может <i>иногда</i> сделать его недоступным.\nУстановите этот флажок, чтобы <i>снять</i> эту защиту.</string>
+    <string name="pref_advanced_verbose_logging">Подробное ведение журнала</string>
+    <string name="pref_advanced_verbose_logging_desc">Включить подробные журналы, которые могут содержать конфиденциальную информацию. Делитесь своими журналами только с теми, кому вы доверяете, после включения этой опции.</string>
+    <string name="pref_advanced_language">Язык</string>
+    <string name="pref_advanced_language_desc">Выбрать язык приложения</string>
+    <string name="pref_advanced_logs">Журналы</string>
+    <string name="pref_advanced_logs_desc">Просмотр последних отладочных журналов приложения</string>
+    <string name="pref_developer">Параметры разработчика</string>
+    <string name="pref_developer_refresh_after_switch">Отправить команду обновления модему</string>
+    <string name="pref_developer_refresh_after_switch_desc">Отправлять ли команду обновления модему после переключения профилей. Попробуйте отключить это, если вы видите сбои.</string>
+    <string name="pref_developer_unfiltered_profile_list">Показать неотфильтрованный список профилей</string>
+    <string name="pref_developer_unfiltered_profile_list_desc">Включить в список непроизводственные профили</string>
+    <string name="pref_developer_ignore_tls_certificate">Игнорировать сертификат TLS SM-DP+</string>
+    <string name="pref_developer_ignore_tls_certificate_desc">Принимать любой сертификат TLS, используемый сервером RSP</string>
+    <string name="pref_developer_euicc_memory_reset">Разрешить стирание eUICC</string>
+    <string name="pref_developer_euicc_memory_reset_desc">Это опасная операция, которая по умолчанию скрыта. В качестве альтернативы вы можете удалить все профили вручную.</string>
+    <string name="pref_developer_es10x_mss_desc">Глобальный ES10x MSS</string>
+    <string-array name="pref_developer_es10x_entry_keys">
+        <item>Высокая скорость</item>
+        <item>Режим совместимости</item>
+    </string-array>
+    <string name="pref_developer_isdr_aid_list">Настроить список ISD-R AID</string>
+    <string name="pref_developer_isdr_aid_list_desc">Некоторые бренды съемных eUICC могут использовать свои собственные нестандартные ISD-R AID, что делает их недоступными для сторонних приложений. Мы можем попытаться использовать нестандартные AID, добавленные в этот список, но нет гарантии, что они будут работать.</string>
+    <string name="pref_info">Информация</string>
+    <string name="pref_info_app_version">Версия приложения</string>
+    <string name="pref_info_source_code">Исходный код</string>
+</resources>
