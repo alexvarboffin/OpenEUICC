@@ -1,0 +1,28 @@
+<resources>
+    <string name="no_euicc_priv">На этом устройстве не найдено eUICC.\nНа некоторых устройствах может потребоваться сначала включить две SIM-карты в меню этого приложения.</string>
+    <string name="channel_type_telephony_manager">TelephonyManager (привилегированный)</string>
+
+    <string name="dsds">Две SIM-карты</string>
+
+    <string name="toast_dsds_switched">Состояние DSDS переключено. Подождите, пока модем перезапустится.</string>
+
+    <string name="footer_mep">Этот слот поддерживает несколько включенных профилей (MEP). Чтобы включить или отключить эту функцию, используйте инструмент «Сопоставление слотов».</string>
+
+    <string name="slot_mapping">Сопоставление слотов</string>
+    <string name="slot_mapping_logical_slot">Логический слот %d:</string>
+    <string name="slot_mapping_port">Слот %1$d Порт %2$d</string>
+    <string name="slot_mapping_help">Ваш телефон имеет %1$d логических и %2$d физических слотов для SIM-карт.%3$s\n\nВыберите, какому физическому слоту и/или «порту» должен соответствовать каждый логический слот. Обратите внимание, что не все режимы сопоставления могут поддерживаться оборудованием.</string>
+    <string name="slot_mapping_help_mep">\n\nФизический слот %1$d поддерживает несколько включенных профилей (MEP). Чтобы использовать эту функцию, назначьте ее %2$d виртуальных «портов» разным логическим слотам, показанным выше.\n\nПри включенном MEP «порты» будут вести себя как отдельные слоты eSIM в OpenEUICC, за исключением общего списка профилей.</string>
+    <string name="slot_mapping_help_dsds">\nРежим двух SIM-карт поддерживается, но отключен. Если ваше устройство поставляется со встроенным чипом eSIM, он может быть не включен по умолчанию. Измените сопоставление выше или включите две SIM-карты, чтобы получить доступ к вашей eSIM.</string>
+    <string name="slot_mapping_completed">Новое сопоставление слотов установлено. Подождите, пока модем обновит слоты.</string>
+    <string name="slot_mapping_failure">Указанное сопоставление может быть недействительным или не поддерживаться оборудованием.</string>
+
+    <string name="lui_title">Подключитесь к мобильной сети, загрузив eSIM</string>
+    <string name="lui_desc">Ваше устройство поддерживает eSIM. Чтобы подключиться к мобильной сети, загрузите eSIM, выданную оператором, или вставьте физическую SIM-карту.</string>
+    <string name="lui_skip">Пропустить</string>
+    <string name="lui_download">Загрузить eSIM</string>
+
+    <!-- Preference -->
+    <string name="pref_developer_telephony_manager_removable">Использовать TelephonyManager везде</string>
+    <string name="pref_developer_telephony_manager_removable_desc">По умолчанию для съемных eUICC предпринимается попытка использовать только OMAPI, чтобы соответствовать тому, что делается в непривилегированном режиме (т. е. EasyEUICC). На некоторых устройствах это может работать некорректно. Выберите этот параметр, чтобы принудительно использовать TelephonyManager даже для съемных eUICC.</string>
+</resources>

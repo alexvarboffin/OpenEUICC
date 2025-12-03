@@ -129,7 +129,7 @@
     <string name="profile_rename_failure">Неизвестная ошибка при переименовании профиля</string>
 
     <string name="profile_delete_confirm">Вы уверены, что хотите удалить профиль %s? Эта операция необратима.</string>
-    <string name="profile_delete_confirm_input">Введите '%s' здесь, чтобы подтвердить удаление</string>
+    <string name="profile_delete_confirm_input">Введите \'%s\' здесь, чтобы подтвердить удаление</string>
 
     <string name="profile_notifications">Уведомления</string>
     <string name="profile_notifications_detailed_format">Уведомления (%s)</string>
@@ -166,7 +166,7 @@
     <string name="euicc_memory_reset">Стереть eUICC</string>
     <string name="euicc_memory_reset_title">Стереть eUICC</string>
     <string name="euicc_memory_reset_message">Пожалуйста, подтвердите удаление всех профилей на этом чипе и поймите, что эта операция необратима.\n\nEID: %1$s\n\n%2$s</string>
-    <string name="euicc_memory_reset_hint_text">Введите '%s' здесь, чтобы подтвердить</string>
+    <string name="euicc_memory_reset_hint_text">Введите \'%s\' здесь, чтобы подтвердить</string>
     <string name="euicc_memory_reset_confirm_text">Я ПОДТВЕРЖДАЮ, ЧТО СТИРАЮ ЧИП, EID КОТОРОГО ЗАКАНЧИВАЕТСЯ НА %s, И ПОНИМАЮ, ЧТО ЭТО НЕОБРАТИМО</string>
     <string name="euicc_memory_reset_invoke_button">Стереть</string>
 

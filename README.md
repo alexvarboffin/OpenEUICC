@@ -27,7 +27,7 @@ Building (Gradle)
 ===
 
 Make sure you have all submodules cloned and updated by running
-[keystore.properties](keystore.properties)
+
 ```shell
 git submodule update --init
 ```

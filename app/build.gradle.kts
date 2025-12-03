@@ -10,25 +10,10 @@ apply {
     plugin<MyVersioningPlugin>()
     plugin<MySigningPlugin>()
 }
-val majorVersion = 1
-val minorVersion = 3
-val patchVersion = 1
-//val versionSuffix = "beta.1"
-val versionSuffix = ""//"" для стабильной версии
 
-val _versionName = if (versionSuffix.isNotBlank()) {
-    "$majorVersion.$minorVersion.$patchVersion-$versionSuffix"
-} else {
-    "$majorVersion.$minorVersion.$patchVersion"
-}
-
-val _versionCode = majorVersion * 10000 + minorVersion * 100 + patchVersion
-//=====================================================================
 android {
     namespace = "im.angry.openeuicc"
     compileSdk = 35
-
-
 
     defaultConfig {
         applicationId = "im.angry.openeuicc"
@@ -36,9 +21,6 @@ android {
         targetSdk = 35
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-
-        versionCode = _versionCode
-        versionName = _versionName
     }
 
     buildTypes {
