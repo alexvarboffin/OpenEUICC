@@ -38,12 +38,12 @@ open class SettingsFragment: PreferenceFragmentCompat() {
                 .collect()
         }
 
-        requirePreference<Preference>("pref_info_app_version").apply {
-            summary = requireContext().selfAppVersion
-
-            // Enable developer options when this is clicked for 7 times
-            setOnPreferenceClickListener(::onAppVersionClicked)
-        }
+//        requirePreference<Preference>("pref_info_app_version").apply {
+//            summary = requireContext().selfAppVersion
+//
+//            // Enable developer options when this is clicked for 7 times
+//            setOnPreferenceClickListener(::onAppVersionClicked)
+//        }
 
         requirePreference<Preference>("pref_advanced_language").apply {
             if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return@apply

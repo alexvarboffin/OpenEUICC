@@ -28,6 +28,11 @@ android {
         release {
             isMinifyEnabled = false
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            externalNativeBuild {
+                ndkBuild {
+                    cFlags.add("-Os")
+                }
+            }
         }
     }
     externalNativeBuild {
